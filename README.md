@@ -1,12 +1,14 @@
 <div align="center">
 
-# Hi, I'm Deepu 👋
+<img width="100%" alt="Deepu • DuckHost — Founder &amp; Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=Deepu%20%E2%80%A2%20DuckHost&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20Developer&descAlignY=60&descSize=20&animation=fadeIn" />
 
-### Founder & Developer at **DuckHost**
+<img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=680&height=50&lines=Founder+%26+Owner+%40+DuckHost;Building+Duck+CLI+%E2%80%94+AI+Support+Agents;Cloud+Hosting+%E2%80%A2+VPS+%E2%80%A2+Python+%E2%80%A2+Laravel+%E2%80%A2+Automation" />
 
-[![Website](https://img.shields.io/badge/DuckHost-duckhost.top-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://duckhost.top)
-[![Duck CLI](https://img.shields.io/badge/Duck%20CLI-AI%20Support%20Agents-22c55e?style=for-the-badge&logo=terminal&logoColor=white)](https://cli.support.drxvpshost.org)
-[![GitHub](https://img.shields.io/badge/GitHub-duckhosting-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/duckhosting)
+<p>
+  <a href="https://duckhost.top"><img alt="DuckHost Website" src="https://img.shields.io/badge/Website-duckhost.top-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://cli.support.drxvpshost.org"><img alt="Duck CLI" src="https://img.shields.io/badge/Duck%20CLI-AI%20Support%20Agents-22c55e?style=for-the-badge&logo=terminal&logoColor=white" /></a>
+  <a href="https://github.com/duckhosting"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-duckhosting-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 </div>
 
@@ -16,9 +18,28 @@
 
 I'm the founder and developer behind **DuckHost** — a web hosting & VPS brand — and I spend my days building the tools that power it.
 
-- 🏠 **DuckHost** — web hosting & VPS at [duckhost.top](https://duckhost.top)
-- 🤖 **Duck CLI** — AI support agents at [cli.support.drxvpshost.org](https://cli.support.drxvpshost.org)
+- 🏠 **DuckHost** — high-performance web hosting, VPS & cloud infrastructure at [duckhost.top](https://duckhost.top)
+- 🤖 **Duck CLI** — AI-powered support agents, live chat & WHMCS automation at [cli.support.drxvpshost.org](https://cli.support.drxvpshost.org)
 - ⚡ **Telegram & automation bots** — handy tools that save time
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🦆 DuckHost</h3>
+      <p><b>High-performance web hosting, VPS &amp; cloud infrastructure</b></p>
+      <a href="https://duckhost.top"><img alt="Visit DuckHost" src="https://img.shields.io/badge/Visit-duckhost.top-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+    </td>
+    <td align="center" width="50%">
+      <h3>🤖 Duck CLI</h3>
+      <p><b>AI-powered support agents, live chat &amp; WHMCS automation</b></p>
+      <a href="https://cli.support.drxvpshost.org"><img alt="Visit Duck CLI" src="https://img.shields.io/badge/Visit-Duck%20CLI-22c55e?style=for-the-badge&logo=terminal&logoColor=white" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -26,16 +47,15 @@ I'm the founder and developer behind **DuckHost** — a web hosting & VPS brand 
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![WHMCS](https://img.shields.io/badge/WHMCS-4F5D75?style=for-the-badge)
+**💻 Languages & Frameworks**
+
+<img alt="Python, PHP, Laravel, Node.js, Bash" src="https://skillicons.dev/icons?i=py,php,laravel,nodejs,bash&theme=dark" />
+
+<br/><br/>
+
+**☁️ Infrastructure & Cloud**
+
+<img alt="Linux, Docker, MySQL, MongoDB, Cloudflare, Nginx, Git" src="https://skillicons.dev/icons?i=linux,docker,mysql,mongodb,cloudflare,nginx,git&theme=dark" />
 
 </div>
 
@@ -45,9 +65,16 @@ I'm the founder and developer behind **DuckHost** — a web hosting & VPS brand 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=duckhosting&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+<img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=duckhosting&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=12" />
+<img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duckhosting&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&border_radius=12" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=duckhosting&layout=compact&theme=tokyonight&hide_border=true)
+<br/><br/>
+
+<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=duckhosting&theme=tokyonight&hide_border=true&border_radius=12" />
+
+<br/><br/>
+
+<img width="100%" alt="Profile Summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=duckhosting&theme=tokyonight" />
 
 </div>
 
@@ -57,13 +84,14 @@ I'm the founder and developer behind **DuckHost** — a web hosting & VPS brand 
 
 <div align="center">
 
-[![DuckHost](https://img.shields.io/badge/DuckHost-duckhost.top-0ea5e9?style=for-the-badge)](https://duckhost.top)
-[![Duck CLI](https://img.shields.io/badge/Duck%20CLI-cli.support.drxvpshost.org-22c55e?style=for-the-badge)](https://cli.support.drxvpshost.org)
+<a href="https://duckhost.top"><img alt="DuckHost" src="https://img.shields.io/badge/DuckHost-duckhost.top-06b6d4?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://cli.support.drxvpshost.org"><img alt="Duck CLI" src="https://img.shields.io/badge/Duck%20CLI-cli.support.drxvpshost.org-22c55e?style=for-the-badge&logo=terminal&logoColor=white" /></a>
+<a href="https://github.com/duckhosting"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-duckhosting-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
 <i>Building hosting & AI tools from India 🇮🇳</i>
+
 </div>
+
+<img width="100%" alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=26&fontColor=ffffff&animation=fadeIn" />
