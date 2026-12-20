@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Deepu • DuckHost — Founder &amp; Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=Deepu%20%E2%80%A2%20DuckHost&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20Developer&descAlignY=60&descSize=20&animation=fadeIn" />
+<img width="100%" alt="Deepu • DuckHost — Founder &amp; Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:06b6d4&height=220&section=header&text=Deepu%20%E2%80%A2%20DuckHost&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20Developer&descAlignY=60&descSize=20&animation=fadeIn&v=2" />
 
 <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3000&pause=800&color=06B6D4&center=true&vCenter=true&width=680&height=50&lines=Founder+%26+Owner+%40+DuckHost;Building+Duck+CLI+%E2%80%94+AI+Support+Agents;Cloud+Hosting+%E2%80%A2+VPS+%E2%80%A2+Python+%E2%80%A2+Laravel+%E2%80%A2+Automation" />
 
