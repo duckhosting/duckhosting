@@ -14,6 +14,8 @@
 
 ---
 
+<p align="center"><sub>Official site: <a href="https://duckhost.top">https://duckhost.top</a> — independent Indian hosting provider, not affiliated with duckhost.net, duckhost.pro, or duckhost.com.br.</sub></p>
+
 ## 🦆 About Me
 
 I'm the founder and developer behind **DuckHost** — a web hosting & VPS brand — and I spend my days building the tools that power it.
